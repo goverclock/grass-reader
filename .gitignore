@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/grass-windows/
+!/myrss-android/
+.kotlin/
+.idea/
+__pycache__/
+*.pyc
+*.apk
+*.aab
+*.pfx
+*.pem
+*.key
+.env*
+*.db
+*.log
